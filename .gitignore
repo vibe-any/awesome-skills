@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Generated output
+**/dist/
+**/build/
+**/lib/
+**/coverage/
+.nyc_output/
+*.js.map
+
+# Local configuration and credentials
+.env
+.env.*.local
+*.key
+*.pem
+*.p12
+
+# Temporary files
+tmp/
+temp/
+*.tmp

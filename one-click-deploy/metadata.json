@@ -1,0 +1,11 @@
+{
+  "name": "one-click-deploy",
+  "description": "将本地静态网站或已构建前端项目发布到 Surge 或 Cloudflare Pages 的可移植部署 skill。",
+  "version": "1.0.0",
+  "entrypoint": "scripts/one-click-deploy.sh",
+  "providers": ["surge", "cf-pages"],
+  "requires": {
+    "shell": "bash",
+    "optional": ["npm", "curl", "surge", "wrangler"]
+  }
+}

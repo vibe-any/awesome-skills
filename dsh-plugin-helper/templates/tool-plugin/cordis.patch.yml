@@ -1,0 +1,12 @@
+# Bundle 的 patch 层：`insert` 新增组合条目。
+# `dsh plugin --profile <name> add .` 安装后，本行自动激活插件。
+#
+# 必须用 `insert:`。不带 `insert` 的补丁是「按 id 覆盖已有条目」，目标 id
+# 不存在时只会 warn（`patch: entry <id> not found`）后跳过 —— 插件装上了却
+# 永远不加载。顶层 `insert` 追加到组合根；只有在 `id` 指向一个 group 条目时
+# 才会插进那个 group。
+- insert:
+    - id: hello-tool
+      name: '@deepseek-ai/dsh-hello-tool'
+      config:
+        greeting: 'Hello from dsh plugin!'
