@@ -8,6 +8,7 @@
 |---|---|
 | [`dsh-plugin-helper`](./dsh-plugin-helper/) | 将自然语言需求转化为可安装的 DeepSeek Harness（dsh）插件，并提供插件模板与扩展点参考。 |
 | [`one-click-deploy`](./one-click-deploy/) | 将静态网站或已构建的前端项目发布到 Surge 或 Cloudflare Pages。 |
+| [`pwa-save-article`](./pwa-save-article/) | 通过 PlayWithAI（pwa）资源站的 create-article 发文 API 保存文章，支持存为草稿或直接发布。 |
 
 后续新增 Skill 时，直接在根目录创建新的子目录即可。
 
@@ -21,11 +22,19 @@
 bash one-click-deploy/scripts/one-click-deploy.sh ./dist --provider surge
 ```
 
+例如，使用发文保存 Skill（需先将其安装到目标项目的 `.agents/skills/pwa-save-article/`，并配置 `PWAI_API_KEY`；可先 `--dry-run` 只做本地校验）：
+
+```bash
+node .agents/skills/pwa-save-article/scripts/save_article.mjs --file payload.json --dry-run
+node .agents/skills/pwa-save-article/scripts/save_article.mjs --file payload.json
+```
+
 具体依赖、参数和安全边界请参阅：
 
 - [`dsh-plugin-helper/SKILL.md`](./dsh-plugin-helper/SKILL.md)
 - [`one-click-deploy/README.md`](./one-click-deploy/README.md)
 - [`one-click-deploy/SKILL.md`](./one-click-deploy/SKILL.md)
+- [`pwa-save-article/SKILL.md`](./pwa-save-article/SKILL.md)
 
 ## 目录约定
 
